@@ -11,7 +11,7 @@ $errors=[];
 foreach (['ADS-B.lol'=>'https://api.adsb.lol/v2/point/'] as $name=>$base) {
 $url=$base.rawurlencode((string)$lat).'/'.rawurlencode((string)$lon).'/'.$r;
 $ch=curl_init($url);
-curl_setopt_array($ch,[CURLOPT_RETURNTRANSFER=>true,CURLOPT_CONNECTTIMEOUT=>15,CURLOPT_TIMEOUT=>25,CURLOPT_SSL_VERIFYPEER=>true,CURLOPT_SSL_VERIFYHOST=>2,CURLOPT_USERAGENT=>'AviationTrackerMonitor/1.0.3',CURLOPT_HTTPHEADER=>['Accept: application/json']]);
+curl_setopt_array($ch,[CURLOPT_RETURNTRANSFER=>true,CURLOPT_CONNECTTIMEOUT=>15,CURLOPT_TIMEOUT=>25,CURLOPT_SSL_VERIFYPEER=>true,CURLOPT_SSL_VERIFYHOST=>2,CURLOPT_USERAGENT=>'AviationTrackerMonitor/1.0.4',CURLOPT_HTTPHEADER=>['Accept: application/json']]);
 $body=curl_exec($ch); $error=curl_error($ch); $status=curl_getinfo($ch,CURLINFO_HTTP_CODE); curl_close($ch);
 if ($body===false) { $errors[]=$name.': '.$error; continue; }
 if ($status!==200) { $errors[]=$name.': HTTP '.$status; continue; }
