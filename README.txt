@@ -1,1 +1,3 @@
-V1.0.1 — Extrair os ficheiros para C:\xampp\htdocs\atm e abrir http://localhost/atm/. Requer Apache, PHP e cURL. Teste: http://localhost/atm/api.php?lat=41.15&lon=-8.61&radius=11 . O proxy mantém a validação TLS. GitHub Pages não executa PHP.
+Aviation Tracker Monitor V1.0.2
+Extrair para C:\xampp\htdocs\atm e abrir http://localhost/atm/.
+Requer PHP cURL e internet. Proxy tenta Airplanes.live e ADS-B.lol. Raio API em milhas náuticas; interface em km. HTTPS verificado. APIs reais não validadas neste ambiente.
