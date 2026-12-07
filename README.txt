@@ -1,3 +1,1 @@
-Aviation Tracker Monitor V1.0
-Copiar a pasta para C:\xampp\htdocs\aviation-tracker e abrir http://localhost/aviation-tracker/ ou publicar index.html no GitHub Pages (HTTPS).
-Autorizar localização. O modo demonstração usa dados fictícios. API externa não validada em execução; poderá exigir proxy se CORS bloquear pedidos. Rotas reais não disponíveis nesta versão. Não usar para navegação aeronáutica.
+V1.0.1 — Extrair os ficheiros para C:\xampp\htdocs\atm e abrir http://localhost/atm/. Requer Apache, PHP e cURL. Teste: http://localhost/atm/api.php?lat=41.15&lon=-8.61&radius=11 . O proxy mantém a validação TLS. GitHub Pages não executa PHP.
