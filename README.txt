@@ -9,3 +9,5 @@ Adaptive Fill (predefinido), Proportional Fit (proporção 1.93:1), Classic. Pre
 
 V1.2 — Themes & Personalization
 Oito temas, cores personalizadas, brilho, LED, fonte e visibilidade. Preferências locais. APIs inalteradas. Minimalist desativa o efeito LED.
+
+V1.3: Visualização nas configurações: LED Only (predefinido), Radar Only, Map Only, LED + Radar, LED + Map. Botão Alternar radar / LED. Radar usa dados existentes; mapa usa Leaflet CDN e mosaicos OpenStreetMap, necessita internet e transmite pedidos de mosaicos da área visualizada. Selecionar aeronave por clique; rotação automática mantém-se.
