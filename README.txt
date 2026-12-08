@@ -14,3 +14,6 @@ V1.3: Visualização nas configurações: LED Only (predefinido), Radar Only, Ma
 
 V1.3.1 — Adaptive Split View & UI Refinement
 Configurações: proporção LED 30–70%, identificadores, círculos e varrimento opcional. Arrastar o divisor, usar setas ou duplo clique para repor 50%. Preferências locais. Em orientação vertical os painéis ficam empilhados. Etiquetas sem espaço suficiente são omitidas para evitar colisões. APIs inalteradas. Testar em navegador e XAMPP.
+
+V1.3.2 — Classic Window Layout
+Restores horizontal LED identity in normal split view only. Fullscreen rules and data engine unchanged.

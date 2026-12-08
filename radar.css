@@ -10,3 +10,17 @@ html:fullscreen body:not([data-display=classic]) .views.split{gap:0;grid-templat
 @media(orientation:portrait),(max-width:700px){.views.split,html:fullscreen body:not([data-display=classic]) .views.split{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) 12px minmax(0,1fr)}html:fullscreen body:not([data-display=classic]) .views.split{grid-template-rows:minmax(0,var(--split,50%)) 12px minmax(0,1fr)}#splitHandle{cursor:row-resize}#splitHandle:after{inset:4px calc(50% - 24px)}.views.split .scope{min-height:280px}html:fullscreen body:not([data-display=classic]) .views.split .scope{min-height:0}html:fullscreen body:not([data-display=classic]) .views.split .top{flex-direction:row;justify-content:center;text-align:left}.views.split .panel-content{min-height:0}}
 .views.split,html:fullscreen body:not([data-display=classic]) .views.split{grid-template-columns:minmax(0,calc(var(--split,50%) - 6px)) 12px minmax(0,1fr)}
 @media(orientation:portrait),(max-width:700px){.views.split,html:fullscreen body:not([data-display=classic]) .views.split{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,calc(var(--split,50%) - 6px)) 12px minmax(0,1fr)}.views.split{height:clamp(720px,130dvh,1400px)}html:fullscreen body:not([data-display=classic]) .views.split{height:100%}}
+
+/* V1.3.2: restore horizontal LED identity in normal window only. */
+html:not(:fullscreen) .views.split .panel-content{min-height:0;gap:18px;padding:0;align-content:center}
+html:not(:fullscreen) .views.split .panel{display:grid;align-content:center;padding:16px;min-height:300px}
+html:not(:fullscreen) .views.split .top{flex-direction:row;text-align:left;gap:3cqw;align-items:center}
+html:not(:fullscreen) .views.split .symbol{width:24cqw!important;font-size:12cqw}
+html:not(:fullscreen) .views.split .symbol img{max-height:24cqw}
+html:not(:fullscreen) .views.split #flight{font-size:clamp(16px,8cqw,40px)!important}
+html:not(:fullscreen) .views.split #route{font-size:clamp(12px,5.5cqw,25px)!important}
+html:not(:fullscreen) .views.split #model{font-size:clamp(10px,3.6cqw,18px)!important}
+html:not(:fullscreen) .views.split .metrics{font-size:clamp(10px,3.6cqw,18px)!important;border:0;padding:0;gap:10px}
+html:not(:fullscreen) .views.split .position svg{width:clamp(36px,14cqw,85px)!important;height:clamp(36px,14cqw,85px)!important}
+html:not(:fullscreen) .views.split #distance{font-size:clamp(12px,4cqw,25px)!important}
+html:not(:fullscreen) .views.split #bearingText,html:not(:fullscreen) .views.split #freshness{font-size:clamp(10px,2.6cqw,15px)!important}
