@@ -6,3 +6,6 @@ V1.1.1: bússola geográfica, atualização configurável, proxy único, cache 1
 
 V1.1.2 — Adaptive Fullscreen Engine
 Adaptive Fill (predefinido), Proportional Fit (proporção 1.93:1), Classic. Preferência guardada localmente. Controlos sobrepostos em fullscreen; reaparecem com atividade. APIs inalteradas.
+
+V1.2 — Themes & Personalization
+Oito temas, cores personalizadas, brilho, LED, fonte e visibilidade. Preferências locais. APIs inalteradas. Minimalist desativa o efeito LED.
