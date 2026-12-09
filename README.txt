@@ -17,3 +17,5 @@ Configurações: proporção LED 30–70%, identificadores, círculos e varrimen
 
 V1.3.2 — Classic Window Layout
 Restores horizontal LED identity in normal split view only. Fullscreen rules and data engine unchanged.
+
+V1.3.4: consultar CONFIGURACAO.md para XAMPP e GitHub Pages.
